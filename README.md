@@ -23,13 +23,13 @@ Ollie is an email security application designed to help users identify potential
 ## Design Showcase
 
 ### Chrome Extension
-![Ollie Chrome Extension](Ollie_bot_UI.png)
+![Ollie Chrome Extension](UI_Designs/Ollie_bot_UI.png)
 
 ### Dashboard
-![Ollie Dashboard](email_outcomes-UI.png)
+![Ollie Dashboard](UI_Designs/email_outcomes-UI.png)
 
 ### Login Interface
-![Dashboard Login](Login_page_ui.png)
+![Dashboard Login](UI_Designs/Login_page_ui.png)
 
 ## Development Notes
 
