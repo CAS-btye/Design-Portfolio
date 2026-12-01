@@ -1,6 +1,7 @@
 # Design-Portfolio
 A collection of UI designs, front-end projects, digital artwork, and creative experiments.
 
+Go to README_DRAWINGS to read about my digital art career!
 
 # Ollie — AI-Powered Email Security Agent
 
