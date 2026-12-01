@@ -33,4 +33,6 @@ Ollie is an email security application designed to help users identify potential
 
 ## Development Notes
 
+These designs and mockups are created in Figma, Canva, and Procreate!
+
 The extension is currently a prototype. The UI and message-state detection are implemented, while live email extraction and backend scanning integration are still in development.
